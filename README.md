@@ -14,8 +14,8 @@ Proyecto de la Evaluación Final Transversal de **DSY1102 Programación Orientad
 ## Estado del proyecto
 
 - [x] Ficha de propuesta
-- [ ] Caso aprobado por el docente
-- [ ] Variante sorteada: Regla R___ | Interfaz I___
+- [x] Caso aprobado por el docente
+- [x] Variante sorteada: Regla R___ | Interfaz I___
 - [ ] Modelo
 - [ ] Base de datos y acceso a datos
 - [ ] Vistas y controladores
