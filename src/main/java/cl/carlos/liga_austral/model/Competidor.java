@@ -94,6 +94,6 @@ public abstract class Competidor {
     }
     public abstract String getTipo();
     public abstract String getPrefijoCodigo();
-    public abstract String getJuegosPermitidos();
+    public abstract List<String> getJuegosPermitidos();
     public abstract double calcularCostoInscripcion();
 }
