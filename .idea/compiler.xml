@@ -6,6 +6,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="Liga-Austral-E-Sports" />
         <module name="liga-austral" />
       </profile>
     </annotationProcessing>
