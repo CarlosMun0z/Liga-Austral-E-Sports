@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.carlos.liga_austral.controller.RegistroController"
+      spacing="12" prefWidth="980" prefHeight="560">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+
+    <Label text="Liga Austral E-Sports — Registro de competidores" styleClass="titulo"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Buscar"/>
+        <TextField fx:id="txtBuscar" promptText="Código u organización" prefWidth="300"/>
+    </HBox>
+
+    <VBox spacing="8" VBox.vgrow="ALWAYS">
+        <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="90"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="80"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="160"/>
+                <TableColumn fx:id="colOrganizacion" text="Organización" prefWidth="170"/>
+                <TableColumn fx:id="colJuego" text="Juego" prefWidth="150"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="120"/>
+                <TableColumn fx:id="colCosto" text="Costo inscripción" prefWidth="140"/>
+            </columns>
+        </TableView>
+        <HBox spacing="8">
+            <Button text="Registrar" styleClass="boton-principal" onAction="#onRegistrar"/>
+            <Button text="Editar" onAction="#onEditar"/>
+            <Button text="Eliminar" styleClass="boton-peligro" onAction="#onEliminar"/>
+        </HBox>
+    </VBox>
+
+    <Label fx:id="lblMensaje" maxWidth="Infinity" minHeight="34" wrapText="true"/>
+</VBox>
