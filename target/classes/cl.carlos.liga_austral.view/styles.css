@@ -1,0 +1,111 @@
+.root {
+    -fx-font-size: 13px;
+    -fx-background-color: #0d0e13;
+    -fx-base: #1e2130;
+    -fx-control-inner-background: #161821;
+    -fx-accent: #e63946;
+    -fx-focus-color: #ff2e4d;
+}
+
+.label {
+    -fx-text-fill: #e6e8ef;
+}
+
+.titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: transparent transparent transparent #ff2e4d;
+    -fx-border-width: 0 0 0 4;
+    -fx-padding: 2 0 2 10;
+}
+
+.subtitulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff2e4d;
+}
+
+.text-field,
+.combo-box {
+    -fx-background-color: #161821;
+    -fx-border-color: #2a2e40;
+    -fx-text-fill: #e6e8ef;
+    -fx-prompt-text-fill: #6c7286;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: #ff2e4d;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #e6e8ef;
+}
+
+.check-box {
+    -fx-text-fill: #e6e8ef;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #ff2e4d;
+}
+
+.button {
+    -fx-background-color: #1e2130;
+    -fx-border-color: #2a2e40;
+    -fx-text-fill: #e6e8ef;
+    -fx-cursor: hand;
+}
+
+.boton-principal {
+    -fx-background-color: #e63946;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.boton-peligro {
+    -fx-background-color: transparent;
+    -fx-border-color: #e63946;
+    -fx-text-fill: #ff8a96;
+}
+
+.button:hover {
+    -fx-opacity: 0.85;
+}
+
+.table-view {
+    -fx-background-color: #161821;
+    -fx-border-color: #2a2e40;
+}
+
+
+.table-view .column-header-background,
+.table-view .column-header {
+    -fx-background-color: #8f1d27;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #161821;
+    -fx-text-background-color: #e6e8ef;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #1e2130;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #e63946;
+}
+
+.dialog-pane {
+    -fx-background-color: #161821;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #8f1d27;
+}

@@ -9,7 +9,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
-        FXMLLoader loader = new FXMLLoader(App.class.getResource("view/main-view.fxml"));
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("view/registro-view.fxml"));
         Scene scene = new Scene(loader.load());
         scene.getStylesheets().add(App.class.getResource("view/styles.css").toExternalForm());
         stage.setTitle("Liga Austral E-Sports — Registro de competidores");
