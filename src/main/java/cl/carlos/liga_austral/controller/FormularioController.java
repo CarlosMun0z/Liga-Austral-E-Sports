@@ -43,7 +43,7 @@ public class FormularioController {
     @FXML private Label lblMensaje;
 
     private Competidor competidorEnEdicion;
-    
+
     private String mensajeExito;
 
     @FXML
