@@ -156,7 +156,7 @@ public class RegistroController {
 
     private boolean hayDao() {
         if (dao == null) {
-            mostrarError("Aún no hay una implementación de CompetidorDAO asignada en MainController.");
+            mostrarError("Aún no hay una implementación de CompetidorDAO asignada en RegistroController.");
             return false;
         }
         return true;

@@ -2,14 +2,13 @@ package cl.carlos.liga_austral.dao;
 
 import cl.carlos.liga_austral.conexion.ConexionBD;
 import cl.carlos.liga_austral.model.Organizacion;
-import com.mysql.cj.jdbc.result.ResultSetImpl;
 
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
 public class OrganizacionMySQLDAO implements OrganizacionDAO {
-    private static final int ERROR_DUPLICADO = 1602;
+    private static final int ERROR_DUPLICADO = 1062;
 
     private PersistenciaException error(String operacion,Exception causa){
         String ayuda = "Revisa los datos y la configuracion de MySQL ("+causa.getMessage()+")";
@@ -18,7 +17,7 @@ public class OrganizacionMySQLDAO implements OrganizacionDAO {
         } else if (causa instanceof SQLException sql && sql.getErrorCode() == ERROR_DUPLICADO) {
             ayuda = "Ya existe una organizacion con ese nombre";
         }
-        return new PersistenciaException("No se pudo"+operacion+". "+ayuda, causa);
+        return new PersistenciaException("No se pudo "+operacion+". "+ayuda, causa);
     }
 
     @Override

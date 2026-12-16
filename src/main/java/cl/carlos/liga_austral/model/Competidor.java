@@ -1,7 +1,6 @@
 package cl.carlos.liga_austral.model;
 
 import java.util.List;
-import java.util.Locale;
 
 public abstract class Competidor {
     public static final int VICTORIAS_MINIMAS = 0;

@@ -17,7 +17,7 @@ public class CompetidorMySQLDAO implements CompetidorDAO{
     private PersistenciaException error(String operacion, Exception causa){
         String ayuda = "Revisa los datos y la configuracion de MySQL (" + causa.getMessage() + ")";
         if (causa instanceof SQLException sql && sql.getSQLState() != null && sql.getSQLState().startsWith("08")){
-            ayuda= "No hay conexcion con MySQL. Verifica que este iniciado en Laragon.";
+            ayuda= "No hay conexion con MySQL. Verifica que este iniciado en Laragon.";
         }else if (causa instanceof SQLException sql && sql.getErrorCode() == ERROR_DUPLICADO){
             ayuda = sql.getMessage().contains("uq_competidor_codigo")
                     ? "Ya existe un competidor con ese código."
