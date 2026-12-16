@@ -5,7 +5,7 @@ import java.util.List;
 public class Jugador extends Competidor implements Patrocinable{
     public static final String TIPO = "Jugador";
     public static final String PREFIJO = "JUG";
-    public static final List<String> JUEGOS = List.of("Fornite", "EA Sport FC", "Street Fighter 6", "Clash Royale");
+    public static final List<String> JUEGOS = List.of("Fortnite", "EA Sports FC", "Street Fighter 6", "Clash Royale");
     public static final List<String> PLATAFORMAS = List.of("PC","PlayStation","Xbox","Nintendo Switch");
     public static final int EDAD_MINIMA=16;
     public static final int EDAD_MAXIMA=45;

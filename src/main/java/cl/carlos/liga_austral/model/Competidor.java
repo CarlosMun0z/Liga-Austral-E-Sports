@@ -67,7 +67,7 @@ public abstract class Competidor {
     public int getVictorias(){
         return victorias;
     }
-    public void setVictorias(int Victorias){
+    public void setVictorias(int victorias){
         if(victorias < VICTORIAS_MINIMAS || victorias>VICTORIAS_MAXIMAS){
             throw new IllegalArgumentException("Las victorias deben estar entre 0 y 999.");
         }

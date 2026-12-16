@@ -60,7 +60,7 @@ public class Organizacion {
     }
 
     public void setTelefono(String telefono) {
-        if (telefono == null || telefono.trim().matches("9\\d{8}")) {
+        if (telefono == null || !telefono.trim().matches("9\\d{8}")) {
             throw new IllegalArgumentException("El teléfono debe tener 9 dígitos y empezar con 9 (ej: 912345678).");
         }
         this.telefono = telefono.trim();
